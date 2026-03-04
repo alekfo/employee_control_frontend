@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Поиск сотрудника</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <button id="logoutBtn" class="button">Выйти</button>
+        </nav>
+    </header>
+    <h1>Поиск сотрудника</h1>
+    <form id="searchForm">
+        <label>Имя:</label>
+        <input type="text" id="searchName" required>
+        <button type="submit">Найти</button>
+    </form>
+    <div id="results" class="list-container"></div>
+    <a href="index.html" class="button">← На главную</a>
+
+    <script src="search_employee.js"></script>
+    <script src="logout.js"></script>
+</body>
+</html>
