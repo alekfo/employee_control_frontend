@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <title>Управление сотрудниками</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/index.js"></script>
+    <script src="js/logout.js"></script>
 </head>
 <body>
     <header>
@@ -11,14 +13,72 @@
             <button id="logoutBtn" class="button">Выйти</button>
         </nav>
     </header>
-    
-    <h1>Управление сотрудниками</h1>
-    <div class="menu">
-        <a href="add.html" class="button">➕ Добавить сотрудника</a>
-        <a href="list.html" class="button">📋 Все сотрудники</a>
-        <a href="search.html" class="button">🔍 Поиск сотрудника</a>
-    </div>
-    <script src="index.js"></script>
-    <script src="logout.js"></script>
+    <section class="main-layout">
+        <div class="menu-section">
+            <h1>Меню</h1>
+            <div class="menu">
+                <!-- Задачи -->
+                <div class="menu-item">
+                    <button class="button main-btn">📋 Задачи</button>
+                    <div class="submenu">
+                        <button class="sub-button" data-section="tasks_all">📚 Все задачи</button>
+                        <button class="sub-button" data-section="tasks_mine">📌 Мои задачи</button>
+                        <button class="sub-button" data-section="tasks_seek">🔎 Поиск задачи</button>
+                        <button class="sub-button" data-section="tasks_add">➕ Добавить задачу</button>
+                    </div>
+                </div>
+                <!-- Объекты -->
+                <div class="menu-item">
+                    <button class="button main-btn">🏢 Объекты</button>
+                    <div class="submenu">
+                        <button class="sub-button" data-section="objects_all">🏗️ Все объекты</button>
+                        <button class="sub-button" data-section="objects_seek">🔎 Поиск объекта</button>
+                        <button class="sub-button" data-section="objects_add">➕ Добавить объект</button>
+                    </div>
+                </div>
+                <!-- Склады -->
+                <div class="menu-item">
+                    <button class="button main-btn">📦 Склады</button>
+                    <div class="submenu">
+                        <button class="sub-button" data-section="warehouses_stock">⏳ В разработке</button>
+                    </div>
+                </div>
+                <!-- Отчеты -->
+                <div class="menu-item">
+                    <button class="button main-btn">📊 Отчеты</button>
+                    <div class="submenu">
+                        <button class="sub-button" data-section="reports_download">📄 Сформировать отчет</button>
+                        <button class="sub-button" data-section="links_all">🔗 Ссылки на таблицы</button>
+                        <button class="sub-button" data-section="links_add">➕ Добавить ссылку</button>
+                    </div>
+                </div>
+                <!-- Графики -->
+                <div class="menu-item">
+                    <button class="button main-btn">📈 Графики</button>
+                    <div class="submenu">
+                        <button class="sub-button" data-section="charts_download">⬇️ Выгрузить</button>
+                        <button class="sub-button" data-section="charts_add">➕ Добавить</button>
+                    </div>
+                </div>
+                <!-- База знаний -->
+                <div class="menu-item">
+                    <button class="button main-btn">📚 База знаний</button>
+                    <div class="submenu">
+                        <button class="sub-button" data-section="alarms">🚨 Алармы</button>
+                        <button class="sub-button" data-section="instructions">📖 Инструкции</button>
+                        <button class="sub-button" data-section="others">📁 Разное</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="content-panel" class="content-panel">
+            <p>Выберите раздел</p> <!-- начальное сообщение -->
+        </div>
+    </section>
+    <footer>
+        <nav>
+            <button id="contactBtn" class="button"> 📞 Связаться с поддержкой</button>
+        </nav>
+    </footer>
 </body>
 </html>
